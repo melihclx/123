@@ -9,8 +9,9 @@ const taskCount = document.getElementById('taskCount');
 
 // Görev sayacını güncelle
 function updateTaskCount() {
-    const count = taskList.children.length;
-    taskCount.textContent = count;
+    const totalTasks = taskList.children.length;
+    const completedTasks = taskList.querySelectorAll('.task-checkbox:checked').length;
+    taskCount.textContent = `${totalTasks} (${completedTasks} tamamlandı)`;
 }
 
 // Görev ekle fonksiyonu
