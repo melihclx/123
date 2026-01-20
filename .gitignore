@@ -1,0 +1,29 @@
+# Node modules (gelecekte kullanabiliriz)
+node_modules/
+
+# IDE ve Editor dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS dosyaları
+.DS_Store
+Thumbs.db
+
+# Log dosyaları
+*.log
+npm-debug.log*
+
+# Geçici dosyalar
+*.tmp
+*.temp
+
+# Environment dosyaları
+.env
+.env.local
+
+# Build dosyaları
+dist/
+build/
