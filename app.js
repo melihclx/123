@@ -5,6 +5,13 @@
 const taskInput = document.getElementById('taskInput');
 const addBtn = document.getElementById('addBtn');
 const taskList = document.getElementById('taskList');
+const taskCount = document.getElementById('taskCount');
+
+// Görev sayacını güncelle
+function updateTaskCount() {
+    const count = taskList.children.length;
+    taskCount.textContent = count;
+}
 
 // Görev ekle fonksiyonu
 function addTask() {
@@ -27,12 +34,18 @@ function addTask() {
     
     // Input'u temizle
     taskInput.value = '';
+    
+    // Sayacı güncelle
+    updateTaskCount();
 }
 
 // Görev silme fonksiyonu
 function deleteTask(button) {
     const li = button.parentElement;
     taskList.removeChild(li);
+    
+    // Sayacı güncelle
+    updateTaskCount();
 }
 
 // Event listener'lar
@@ -44,3 +57,6 @@ taskInput.addEventListener('keypress', function(e) {
         addTask();
     }
 });
+
+// Sayfa yüklendiğinde sayacı başlat
+updateTaskCount();
