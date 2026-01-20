@@ -25,6 +25,7 @@ function addTask() {
     // Yeni liste öğesi oluştur
     const li = document.createElement('li');
     li.innerHTML = `
+        <input type="checkbox" class="task-checkbox">
         <span>${taskText}</span>
         <button class="delete-btn" onclick="deleteTask(this)">Sil</button>
     `;
