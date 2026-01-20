@@ -74,3 +74,12 @@ taskInput.addEventListener('keypress', function(e) {
 
 // Sayfa yüklendiğinde sayacı başlat
 updateTaskCount();
+
+// Tümünü temizle butonu
+const clearAllBtn = document.getElementById('clearAllBtn');
+clearAllBtn.addEventListener('click', function() {
+    if (confirm('Tüm görevleri silmek istediğinize emin misiniz?')) {
+        taskList.innerHTML = '';
+        updateTaskCount();
+    }
+});
