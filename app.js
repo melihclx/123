@@ -84,3 +84,4 @@ clearAllBtn.addEventListener('click', function() {
     }
 });
 console.log("BUG");
+// More code
