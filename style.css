@@ -49,19 +49,18 @@ p {
 
 #addBtn {
     padding: 12px 24px;
-    background: #28a745;
+    background: #ff6b6b;
     color: white;
     border: none;
     border-radius: 8px;
     cursor: pointer;
     font-size: 16px;
-    font-weight: bold;
-    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
 }
 
 #addBtn:hover {
-    background: #218838;
-    transform: scale(1.05);
+    background: #ee5a52;
+    box-shadow: 0 6px 8px rgba(0,0,0,0.3);
 }
 
 #taskList {
