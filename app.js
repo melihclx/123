@@ -83,3 +83,4 @@ clearAllBtn.addEventListener('click', function() {
         updateTaskCount();
     }
 });
+console.log("BUG");
