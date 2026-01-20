@@ -85,3 +85,19 @@ p {
     border-radius: 5px;
     cursor: pointer;
 }
+
+.task-checkbox {
+    margin-right: 10px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+
+#taskList li span {
+    flex: 1;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}

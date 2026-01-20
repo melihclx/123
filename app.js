@@ -30,6 +30,18 @@ function addTask() {
         <button class="delete-btn" onclick="deleteTask(this)">Sil</button>
     `;
     
+    // Checkbox event listener ekle
+    const checkbox = li.querySelector('.task-checkbox');
+    checkbox.addEventListener('change', function() {
+        const span = this.nextElementSibling;
+        if (this.checked) {
+            span.classList.add('completed');
+        } else {
+            span.classList.remove('completed');
+        }
+        updateTaskCount();
+    });
+    
     // Listeye ekle
     taskList.appendChild(li);
     
